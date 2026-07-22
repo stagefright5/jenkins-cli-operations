@@ -1,0 +1,9 @@
+.DS_Store
+*.zip
+
+# Never commit local Jenkins credentials or generated configuration.
+cli-auth
+config.json
+*.params.json
+.env
+.env.*
